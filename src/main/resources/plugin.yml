@@ -1,0 +1,8 @@
+name: NovaMachines
+version: 5.0.0
+main: com.novax.machines.NovaMachinesPlugin
+api-version: "1.21"
+commands:
+  makine:
+    description: Gelismis makine, tek blok yerlestirme, kablo ucu, ulke ve radar komutlari
+    usage: /makine <al|ulke|guven|guvenkaldir|hattemizle|sinir|bilgi|kaydet> [parametreler]
